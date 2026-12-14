@@ -84,4 +84,10 @@ Brain–Computer Interface, BCI, Neural Engineering, Visual Neuroprosthetics, Ne
 
 ---
 
+## Project Resources
+
+- [System Architecture](architecture.md)
+- [Original Project Presentation](BCI%20For%20vision.pptx)
+---
+
 *Original conceptual project: 2024. Repository documentation published: December 2026.*
